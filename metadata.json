@@ -1,0 +1,6 @@
+{
+  "name": "Anu's Birthday Surprise",
+  "description": "A beautiful, magical mobile birthday surprise webpage for Anu 💜 with a cute passcode entry, dreamy lavender aesthetics, custom sparkles, and interactive cards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
